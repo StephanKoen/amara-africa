@@ -605,7 +605,7 @@ This itinerary is offered as a starting point, not a fixed product. Travel dates
     title: "The Coastal Escape",
     titleItalic: "Coastal Escape",
     oneliner:
-      "Zanzibar's coral coast. Overwater villas, Halal cuisine, and total seclusion.",
+      "Zanzibar's coral coast. Overwater villas, private dining, and total seclusion.",
     duration: "5–8 nights",
     territory: "Tanzania — Zanzibar",
     heroImage:
@@ -888,7 +888,7 @@ This itinerary is offered as a starting point, not a fixed product. Travel dates
       "Table Mountain, the Cape Peninsula and the Bo-Kaap, privately guided",
       "Walker Bay whale watching in season and the marine Big Five",
       "Big Five game drives at dawn and dusk with a private ranger",
-      "Connecting suites and halal-aware dining arranged throughout",
+      "Connecting suites and dining preferences arranged throughout",
       "One Amara journey designer from the Gulf to the ground",
     ],
     inclusions: [
@@ -931,7 +931,7 @@ This itinerary is offered as a starting point, not a fixed product. Travel dates
       "Sabi Sabi Earth Lodge journey",
       "Grootbos private nature reserve stay",
       "GCC travel to South Africa",
-      "halal friendly South Africa tour",
+      "luxury private South Africa tour",
     ],
     body: `The essential South Africa in one unhurried line — the city at its most gracious, the Whale Coast at its stillest, and the Big Five in the private reserve that defined the luxury safari. Three chapters, each given the nights it deserves.
 
@@ -945,7 +945,7 @@ Eleven days, three stays, no wasted movement. Cape Town opens the journey with f
 
 A gracious address on the marina with the harbour on one side and Table Mountain filling the sky on the other. The city's finest shopping and dining sit at the front door, and your dedicated guide collects you from it each morning.
 
-The days here follow the classic Cape arc, privately: the cableway to the summit of Table Mountain and the painted streets of the Bo-Kaap; the full Peninsula day — Boulders Beach penguins, the Cape of Good Hope, and the theatre of the Chapman's Peak drive; and a day among the Constantia and Stellenbosch estates, or simply at leisure between the Waterfront and the spa. Dinner reservations are made ahead at the city's best tables, halal-aware throughout.
+The days here follow the classic Cape arc, privately: the cableway to the summit of Table Mountain and the painted streets of the Bo-Kaap; the full Peninsula day — Boulders Beach penguins, the Cape of Good Hope, and the theatre of the Chapman's Peak drive; and a day among the Constantia and Stellenbosch estates, or simply at leisure between the Waterfront and the spa. Dinner reservations are made ahead at the city's best tables, every preference briefed.
 
 ---
 
@@ -975,7 +975,7 @@ The Sabi Sand lies in a low-risk malaria area — your journey designer will adv
 
 ## Why this journey
 
-Because it is the distilled answer to the first question every traveller asks of South Africa: city, coast and Big Five, each done properly, in eleven days that never feel hurried. Connecting suites, halal-aware dining, prayer times and Qibla arranged, private guiding throughout, and one Amara journey designer carrying every detail from the Gulf to the ground.
+Because it is the distilled answer to the first question every traveller asks of South Africa: city, coast and Big Five, each done properly, in eleven days that never feel hurried. Connecting suites, dining preferences briefed ahead, private guiding throughout, and one Amara journey designer carrying every detail from the Gulf to the ground.
 
 ## Begin your journey
 
@@ -1008,7 +1008,7 @@ This itinerary is offered as a starting point, not a fixed product. Travel dates
       "The cableway, the Waterfront and the Peninsula, privately guided",
       "Walker Bay whales in season; coastal and flower safaris",
       "Walking safaris, bush dining and star-lit skies in Greater Kruger",
-      "Landmark suites with room for the family; halal-aware dining arranged",
+      "Landmark suites with room for the family; dining preferences arranged",
       "One Amara journey designer end to end",
     ],
     inclusions: [
@@ -1051,7 +1051,7 @@ This itinerary is offered as a starting point, not a fixed product. Travel dates
       "Tanda Tula Safari Camp journey",
       "ultimate luxury South Africa",
       "GCC luxury travel Africa",
-      "halal friendly luxury safari",
+      "private luxury safari holiday",
     ],
     body: `The iconic route, taken at its highest register — a landmark marina resort beneath Table Mountain, the great eco-reserve of the Whale Coast, and a classic tented camp in the open Timbavati, where the safari still feels the way it was meant to.
 
@@ -1065,7 +1065,7 @@ Four nights at One&Only Cape Town anchor the city chapter — spa island, celebr
 
 A landmark resort set on its own marina island beneath Table Mountain — vast suites, a spa on its own island, and some of the city's most celebrated dining a lift-ride away. The Waterfront is at the door; the city is yours privately.
 
-Days follow your pace: the cableway to the summit and the harbour and oceans of the V&A; the full Peninsula — Boulders penguins, the Cape of Good Hope, Chapman's Peak; the Constantia and Stellenbosch estates, or a day of spa and shopping in the city. Evenings are reserved ahead at the Cape's best tables, halal-aware.
+Days follow your pace: the cableway to the summit and the harbour and oceans of the V&A; the full Peninsula — Boulders penguins, the Cape of Good Hope, Chapman's Peak; the Constantia and Stellenbosch estates, or a day of spa and shopping in the city. Evenings are reserved ahead at the Cape's best tables, preferences briefed.
 
 ---
 
@@ -1095,7 +1095,7 @@ The Timbavati (Greater Kruger) is a low-risk malaria area — precautions advise
 
 ## Why this journey
 
-For travellers who want the icons — the One&Only name, the Grootbos reserve, the true tented safari — threaded into one line with nothing ordinary in between. Landmark suites with room for the family, halal-aware dining arranged, prayer times and Qibla respected, private guiding and transfers, and one Amara journey designer end to end.
+For travellers who want the icons — the One&Only name, the Grootbos reserve, the true tented safari — threaded into one line with nothing ordinary in between. Landmark suites with room for the family, dining preferences arranged, private guiding and transfers, and one Amara journey designer end to end.
 
 ## Begin your journey
 
@@ -1129,7 +1129,7 @@ This itinerary is offered as a starting point, not a fixed product. Travel dates
       "A guided tour of the Falls and a sunset cruise on the great river",
       "River game viewing and island dining on the Zambezi",
       "Every internal flight, transfer and border formality handled end to end",
-      "Halal-aware dining and prayer times arranged throughout",
+      "Dining preferences briefed throughout; privacy as standard",
     ],
     inclusions: [
       "4 nights at Twelve Apostles Hotel & Spa, Cape Town",
@@ -1185,7 +1185,7 @@ Four nights on the Atlantic coast at the Twelve Apostles open the journey — mo
 
 Between mountain and sea on the Atlantic edge — a dramatic setting, a celebrated spa, and sunsets that need no arranging. The city sits just beyond Lion's Head; your private guide bridges the two.
 
-The days take the classic shape: the cableway and the V&A Waterfront with the Bo-Kaap's painted streets; the Peninsula in full — penguins at Boulders, the Cape of Good Hope, Chapman's Peak; then the Constantia and Stellenbosch estates, or a day given to the coast and the spa. Evening reservations are made ahead, halal-aware.
+The days take the classic shape: the cableway and the V&A Waterfront with the Bo-Kaap's painted streets; the Peninsula in full — penguins at Boulders, the Cape of Good Hope, Chapman's Peak; then the Constantia and Stellenbosch estates, or a day given to the coast and the spa. Evening reservations are made ahead, preferences briefed.
 
 ---
 
@@ -1215,7 +1215,7 @@ Victoria Falls lies in Zimbabwe — your journey designer arranges the border fo
 
 ## Why this journey
 
-Because these are the three chapters travellers cross the world for, and this line joins them without a wasted day — connecting suites for privacy, halal-aware dining arranged, prayer times and Qibla respected, private guiding, and every internal flight, transfer and border crossing handled end to end.
+Because these are the three chapters travellers cross the world for, and this line joins them without a wasted day — connecting suites for privacy, dining preferences arranged, private guiding, and every internal flight, transfer and border crossing handled end to end.
 
 ## Begin your journey
 
@@ -1249,7 +1249,7 @@ This itinerary is offered as a starting point, not a fixed product. Travel dates
       "Pre-booked tee times carried end to end",
       "Table Mountain, Cape Point and the Winelands between rounds",
       "The Knysna lagoon and a Featherbed cruise",
-      "Halal-aware dining throughout; family welcome at every stop",
+      "Dining preferences briefed throughout; family welcome at every stop",
     ],
     inclusions: [
       "4 nights at Steenberg Hotel & Spa, Constantia",
@@ -1346,7 +1346,7 @@ Shamwari is malaria-free — safe for the whole family. Flights: direct Gulf–C
 
 ## Why this journey
 
-Because nowhere else strings three courses of this calibre along one coastline — with a Big Five reserve, malaria-free, waiting at the end. Pre-booked tee times, halal-aware dining throughout, prayer times and Qibla arranged, private transfers, and one Amara journey designer carrying every booking end to end.
+Because nowhere else strings three courses of this calibre along one coastline — with a Big Five reserve, malaria-free, waiting at the end. Pre-booked tee times, dining preferences briefed throughout, private transfers, and one Amara journey designer carrying every booking end to end.
 
 ## Begin your journey
 
@@ -1380,7 +1380,7 @@ This itinerary is offered as a starting point, not a fixed product. Travel dates
       "Table Mountain, Cape Point and the Peninsula, privately guided",
       "The Knysna lagoon and a Featherbed cruise",
       "Big Five drives at dawn and dusk with a private ranger",
-      "Halal-aware dining and prayer times arranged throughout",
+      "Dining preferences briefed throughout; privacy as standard",
     ],
     inclusions: [
       "4 nights at Steenberg Hotel & Spa, Constantia",
@@ -1466,7 +1466,7 @@ Thornybush (Greater Kruger) is a low-risk malaria area — precautions advised; 
 
 ## Why this journey
 
-Because it answers the double brief — serious golf and a serious safari — inside eleven days, with the Garden Route's loveliest stretch in between. Pre-booked tee times, halal-aware dining throughout, prayer times and Qibla arranged, private transfers, and one Amara journey designer end to end.
+Because it answers the double brief — serious golf and a serious safari — inside eleven days, with the Garden Route's loveliest stretch in between. Pre-booked tee times, dining preferences briefed throughout, private transfers, and one Amara journey designer end to end.
 
 ## Begin your journey
 

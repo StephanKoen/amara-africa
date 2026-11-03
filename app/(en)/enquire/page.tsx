@@ -21,8 +21,8 @@ const FAQ_ITEMS: { q: string; a: string }[] = [
     a: "Every Amara journey is entirely private. Nothing is shared and nothing is fixed — we take the temperament of a journey and write it again for your household, down to the pace, the table and the hours in the vehicle.",
   },
   {
-    q: "Can you arrange halal-aware dining and Arabic-speaking hosts?",
-    a: "Halal-aware menus are briefed to every lodge in advance, quietly and without further discussion — that is simply how we work. Arabic-speaking hosts and guides are arranged on request and when available; tell us early and we will do the securing.",
+    q: "Can you arrange dietary preferences and hosts who speak our language?",
+    a: "Every dietary preference is briefed to the lodges in advance, quietly and without further discussion. That is simply how we work. Hosts and guides in your language, Arabic included, are arranged on request and when available; tell us early and we will do the securing.",
   },
   {
     q: "Who looks after our booking?",

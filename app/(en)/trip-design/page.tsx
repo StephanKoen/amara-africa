@@ -29,7 +29,7 @@ const STEPS: { n: string; title: string; body: string }[] = [
     n: "02",
     title: "Your itinerary, written",
     body:
-      "Within days you receive a complete private itinerary — lodges chosen for your household, flights, seasons, dining briefed halal-aware in advance. Revised with you until it is right.",
+      "Within days you receive a complete private itinerary — lodges chosen for your household, flights, seasons, dining preferences briefed in advance. Revised with you until it is right.",
   },
   {
     n: "03",

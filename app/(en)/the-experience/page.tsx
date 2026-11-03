@@ -8,7 +8,7 @@ import NewsletterSection from "@/components/NewsletterSection";
 export const metadata: Metadata = {
   title: "The Experience — The Amara Africa Way",
   description:
-    "The quiet principles that hold every Amara Africa journey. Private, Halal-aware, Arabic on request, and written by one pair of hands.",
+    "The quiet principles that hold every Amara Africa journey. Private, considered, Arabic on request, and written by one pair of hands.",
   alternates: {
     canonical: "/the-experience",
     languages: { en: "/the-experience", ar: "/ar/the-experience" },
@@ -39,11 +39,11 @@ const PRINCIPLES = [
     imagePosition: "left" as const,
   },
   {
-    label: "03 · A Halal-aware kitchen",
+    label: "03 · A kitchen briefed ahead",
     title: "Attended to quietly, arranged before you arrive.",
     body: [
-      "Every lodge we hold is briefed in advance. Menus are adjusted quietly. Prayer times, privacy and the particulars of dietary care are offered as a given, not a favour.",
-      "We do not advertise this as a feature. We mention it here because it is the single question our Gulf guests most often ask, and because the answer is: yes, of course, and without any further discussion.",
+      "Every lodge we hold is briefed in advance. Menus are adjusted quietly. Privacy, your own routines and the particulars of dietary care are offered as a given, not a favour.",
+      "We do not advertise this as a feature. We mention it here because it is among the first questions guests ask, and because the answer is: yes, of course, and without any further discussion.",
     ],
     image: images.foodWine,
     alt: "A considered private table laid for lunch",
@@ -181,9 +181,9 @@ export default function TheExperiencePage() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-0">
             <GccCard
-              label="Halal-aware, quietly"
+              label="Considered, quietly"
               title="Arranged before you arrive"
-              body="Every partner lodge is briefed in advance. Kitchens are adjusted. Prayer times are noted. Privacy is given. You will not be asked to explain."
+              body="Every partner lodge is briefed in advance. Kitchens are adjusted. Preferences are noted. Privacy is given. You will not be asked to explain."
             />
             <GccCard
               label="Arabic on request"

@@ -15,10 +15,11 @@ Gulf — Saudi Arabia, the UAE, Qatar, Kuwait, Bahrain and Oman.
   Nothing is shared and nothing is fixed.
 - A single senior consultant in the Dubai office holds each file from the first
   call to the last goodbye, in Arabic or English as the guest prefers.
-- Halal-aware menus are briefed to every lodge in advance, quietly and without
-  further discussion — that is simply how the house works.
-- Arabic-speaking hosts and guides are arranged on request and when available —
-  guests should mention this early so the house can secure them.
+- Dining preferences are briefed to every lodge in advance, quietly and without
+  further discussion. That is simply how the house works.
+- Hosts and guides in the guest's language, Arabic included, are arranged on
+  request and when available. Guests should mention this early so the house
+  can secure them.
 - WhatsApp concierge: +971 58 858 5960 (https://wa.me/971588585960).
 - Private enquiry form: https://amarafrica.com/enquire — a senior member of the
   house replies in person within one working day. No automated confirmations,
@@ -38,11 +39,11 @@ A: Every Amara journey is entirely private. Nothing is shared and nothing is
 fixed — we take the temperament of a journey and write it again for your
 household, down to the pace, the table and the hours in the vehicle.
 
-Q: Can you arrange halal-aware dining and Arabic-speaking hosts?
-A: Halal-aware menus are briefed to every lodge in advance, quietly and without
-further discussion — that is simply how we work. Arabic-speaking hosts and
-guides are arranged on request and when available; tell us early and we will do
-the securing.
+Q: Can you arrange dietary preferences and hosts who speak our language?
+A: Every dietary preference is briefed to the lodges in advance, quietly and
+without further discussion. That is simply how we work. Hosts and guides in
+your language, Arabic included, are arranged on request and when available;
+tell us early and we will do the securing.
 
 Q: Who looks after our booking?
 A: A single senior consultant in our Dubai office holds your file from the

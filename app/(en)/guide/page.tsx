@@ -41,7 +41,7 @@ const INSIDE: { n: string; title: string; body: string }[] = [
     n: "05",
     title: "How we work, and what it costs",
     body:
-      "Halal-aware dining briefed in advance, privacy as standard, and a frank explanation of what your dirham actually buys at each level.",
+      "Every preference briefed to the kitchens in advance, privacy as standard, and a frank explanation of what your money actually buys at each level.",
   },
 ];
 

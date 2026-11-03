@@ -24,7 +24,7 @@ const ORGANISATION_SCHEMA = {
   alternateName: "أَمَارَا وَ أَفْريقَا",
   url: "https://amarafrica.com",
   description:
-    "Private, considered African safaris built for Gulf travellers — halal-aware service, Arabic-language access, and single-consultant continuity. Offices in Dubai and Cape Town.",
+    "Private, considered African safaris with one senior consultant carrying every detail from first call to flight home. Offices in Dubai and Cape Town.",
   foundingDate: "2025",
   knowsLanguage: ["en", "ar"],
   areaServed: [

@@ -19,11 +19,11 @@ const STRINGS = {
     title: "The Concierge",
     subtitle: "English · العربية — with a person behind it",
     intro:
-      "Ask about our journeys, timing, halal dining or travelling as a family — in English or Arabic. When you are ready, a senior member of the house takes over personally.",
+      "Ask about our journeys, timing, dining or travelling as a family, in English or Arabic. When you are ready, a senior member of the house takes over personally.",
     starters: [
       "Which journey suits a family with young children?",
       "When should we travel to see the Migration?",
-      "هل الطعام حلال في السفاري؟",
+      "كيف تُرتَّب وجبات العائلة في السفاري؟",
     ],
     placeholder: "Write in English or Arabic…",
     send: "Send",
@@ -37,11 +37,11 @@ const STRINGS = {
     title: "الكونسيرج",
     subtitle: "العربية · English — ووراءه إنسان",
     intro:
-      "اسأل عن رحلاتنا، أو التوقيت، أو الطعام الحلال، أو السفر بالعائلة — بالعربية أو الإنجليزية. وحين تكون جاهزاً، يتولى أحد كبار أعضاء الدار الأمر شخصياً.",
+      "اسأل عن رحلاتنا، أو التوقيت، أو الطعام، أو السفر بالعائلة، بالعربية أو الإنجليزية. وحين تكون جاهزاً، يتولى أحد كبار أعضاء الدار الأمر شخصياً.",
     starters: [
       "أي رحلة تناسب عائلة مع أطفال صغار؟",
       "متى نسافر لمشاهدة الهجرة الكبرى؟",
-      "هل الطعام حلال في السفاري؟",
+      "كيف تُرتَّب وجبات العائلة في السفاري؟",
     ],
     placeholder: "اكتب بالعربية أو الإنجليزية…",
     send: "أرسل",

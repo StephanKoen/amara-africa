@@ -78,8 +78,8 @@ export default function HomePage() {
                 body="A single senior consultant in Dubai holds your file. On the ground, a single senior guide holds the pace. Nothing is handed off."
               />
               <Pillar
-                title="Halal-aware by default"
-                body="Our partner lodges can prepare Halal-aware menus without announcement or fuss. Prayer times, privacy, and dietary care are a given, not a request."
+                title="Considered by default"
+                body="Our partner lodges are briefed on your preferences before you land, without announcement or fuss. Privacy, your own rhythm, and dietary care are a given, not a request."
               />
               <Pillar
                 title="Arabic on request"
@@ -166,8 +166,8 @@ export default function HomePage() {
           },
           {
             number: "03",
-            title: "A Halal-aware kitchen",
-            body: "Every lodge we hold is briefed in advance. Menus are adjusted quietly. Prayer times and privacy are offered as a given, not a favour.",
+            title: "A kitchen briefed ahead",
+            body: "Every lodge we hold is briefed in advance. Menus are adjusted quietly. Privacy and your own routines are offered as a given, not a favour.",
           },
           {
             number: "04",
