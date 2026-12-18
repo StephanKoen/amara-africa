@@ -16,6 +16,8 @@ const STRINGS = {
     home: "/",
     enquireHref: "/enquire",
     enquire: "Enquire Privately",
+    tradeHref: "/trade",
+    trade: "Trade Login",
     enquireLead: "Enquire ",
     enquireTail: "Privately",
     requestAccess: "Request Private Access",
@@ -31,6 +33,8 @@ const STRINGS = {
     home: "/ar",
     enquireHref: "/ar/enquire",
     enquire: "استفسر بخصوصية",
+    tradeHref: "https://trade.amarafrica.com/login",
+    trade: "دخول الوكلاء",
     enquireLead: "استفسر ",
     enquireTail: "بخصوصية",
     requestAccess: "اطلب وصولاً خاصاً",
@@ -141,6 +145,13 @@ export default function Nav({ locale = "en" }: { locale?: Locale }) {
 
           {/* Desktop: language + enquire on the trailing side */}
           <div className="hidden md:flex items-center gap-7">
+            <Link
+              href={t.tradeHref}
+              className="text-[11px] uppercase tracking-[0.28em] transition-opacity duration-500 opacity-[0.75] hover:opacity-100"
+              style={{ color: linkColor }}
+            >
+              {t.trade}
+            </Link>
             <LanguageToggle />
             <Link
               href={t.enquireHref}
@@ -238,6 +249,15 @@ export default function Nav({ locale = "en" }: { locale?: Locale }) {
                 </Link>
               </li>
             </ul>
+
+            <Link
+              href={t.tradeHref}
+              onClick={() => setMenuOpen(false)}
+              className="mt-6 text-[11px] uppercase tracking-[0.28em]"
+              style={{ color: "var(--dd-stone)" }}
+            >
+              {t.trade} →
+            </Link>
 
             <div className="mt-8 flex items-center gap-8">
               <Link
